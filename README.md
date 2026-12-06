@@ -22,6 +22,10 @@ npm run dev
 
 Open the local URL printed by Vite. No API key or environment variables are required. `.env.example` is included to make that explicit.
 
+The production build is deployed through GitHub Actions to GitHub Pages at the repository subpath
+`https://mihaioliu.github.io/TV-Series-Tracker/`. Direct `file://` opening of `index.html` will not load
+the Vite application; use `npm run dev`, `npm run preview`, or the GitHub Pages deployment.
+
 ## Routes
 
 - `/` — dashboard and local watchlist overview.

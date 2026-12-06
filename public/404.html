@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reelwise — TV Series Tracker</title>
+  </head>
+  <body>
+    <script>
+      var base = '/TV-Series-Tracker/';
+      var path = window.location.pathname.replace(base, '') + window.location.search + window.location.hash;
+      window.location.replace(base + '?/' + path.replace(/&/g, '~and~'));
+    </script>
+  </body>
+</html>
