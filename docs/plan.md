@@ -107,8 +107,21 @@ The show ID is the stable key. Watched episode IDs must be unique and belong to 
 
 ## Changes during development
 
-_Append decisions here with their reasons; keep the initial plan above intact._
+- The interface is branded as Reelwise and uses a dark, poster-focused visual system instead of the neutral early sketch. This gives the application a coherent identity without expanding its feature scope.
+- Episode totals are cached with each local entry after a detail request. This lets dashboard and watchlist progress remain meaningful without adding episode tracking to search-result responses.
+- Show summaries are parsed to plain text, with script/style nodes removed, rather than rendered as HTML. This keeps TVMaze content readable without treating API markup as trusted page markup.
+- The project uses Node's built-in test runner for the pure reducer and progress logic; no additional test framework or runtime service was necessary.
 
 ## Completion evidence
 
-_Add desktop and mobile screenshots and a short comparison of the final application with the plan._
+The finished application follows the planned four main screens and not-found route. The dashboard, search, watchlist, show-detail episode tracker, shared reducer, local storage, and API error states are implemented. The main deviation from the sketch is the more distinctive Reelwise visual treatment; the original single-journey scope and data model remain intact.
+
+Desktop dashboard:
+
+![Reelwise dashboard at desktop width](screenshots/desktop.png)
+
+Mobile dashboard:
+
+![Reelwise dashboard at mobile width](screenshots/mobile.png)
+
+Browser validation used a mocked TVMaze response because the browser environment could not resolve `api.tvmaze.com`; this exercised search cards, detail and episode rendering, HTML-summary handling, season marking, local persistence, and status changes. The screenshots show the clean local-data state and were captured at 1440px and 390px widths.
