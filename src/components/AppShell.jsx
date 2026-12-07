@@ -1,7 +1,7 @@
 import { Alert, AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/material';
 import { Link as RouterLink, NavLink, Outlet } from 'react-router-dom';
-import LocalMoviesRoundedIcon from '@mui/icons-material/LocalMoviesRounded';
 import { useWatchlist } from '../state/WatchlistContext.jsx';
+import logo from '../assets/logo.png';
 
 const links = [
   { label: 'Home', to: '/' },
@@ -17,9 +17,9 @@ export default function AppShell() {
       <AppBar position="sticky" elevation={0} className="app-bar">
         <Container maxWidth="lg">
           <Toolbar disableGutters className="toolbar">
-            <Button component={RouterLink} to="/" className="brand" aria-label="Reelwise home">
-              <span className="brand-mark"><LocalMoviesRoundedIcon /></span>
-              <span>reelwise</span>
+            <Button component={RouterLink} to="/" className="brand" aria-label="Watchers home">
+            <img className="brand-logo" src={logo} alt="" />
+              <span>Watchers</span>
             </Button>
             <Box component="nav" aria-label="Main navigation" className="main-nav">
               {links.map(({ label, to }) => (

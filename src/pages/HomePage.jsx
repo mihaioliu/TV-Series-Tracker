@@ -23,7 +23,6 @@ export default function HomePage() {
     <>
       <section className="hero-panel">
         <div className="hero-copy">
-          <Chip icon={<AutoAwesomeRoundedIcon />} label="Your personal TV companion" className="hero-chip" />
           <Typography variant="h1" component="h1" className="hero-title">
             A better way to<br /><span>keep your place.</span>
           </Typography>
@@ -40,11 +39,6 @@ export default function HomePage() {
           </Stack>
         </div>
         <div className="hero-art" aria-hidden="true">
-          <div className="orbit orbit-one" />
-          <div className="orbit orbit-two" />
-          <div className="hero-disc"><span>RW</span></div>
-          <div className="floating-tag tag-top">Next episode?</div>
-          <div className="floating-tag tag-bottom">Right where you left off</div>
         </div>
       </section>
 

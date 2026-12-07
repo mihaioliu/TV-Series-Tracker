@@ -2,11 +2,11 @@ import { createTheme } from '@mui/material/styles';
 
 export const theme = createTheme({
   palette: {
-    mode: 'dark',
-    primary: { main: '#c4f06a', contrastText: '#171a11' },
+    mode: 'light',
+    primary: { main: '#0476F2', contrastText: '#000000' },
     secondary: { main: '#a69bff' },
-    background: { default: '#11131b', paper: '#191c27' },
-    text: { primary: '#f3f1ec', secondary: '#a5a7b3' },
+    background: { default: '#F3F1EC', paper: '#F3F1EC' },
+    text: { primary: '#11131B', secondary: '#11131B' },
     error: { main: '#ff8585' },
     success: { main: '#9de3a1' },
   },
@@ -22,7 +22,7 @@ export const theme = createTheme({
     MuiCard: {
       styleOverrides: {
         root: {
-          border: '1px solid rgba(255,255,255,0.07)',
+          border: '1px solid  rgba(4,118,242,...)',
           backgroundImage: 'none',
         },
       },
